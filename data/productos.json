@@ -6,7 +6,7 @@
       "imagenes": [
         "img/productos/whatsapp-image-2026-11-02-at-19.55.39.jpeg"
       ],
-      "cantidad": 3,
+      "cantidad": 1,
       "nombre": "Combo Pico System Yerbero",
       "categoria": "Mate y Terere",
       "precio": 26000,
@@ -30,8 +30,8 @@
       "imagenes": [
         "img/Quencher 1200.jpeg"
       ],
-      "cantidad": 2,
-      "precio": 13000,
+      "cantidad": 1,
+      "precio": 16000,
       "destacado": true,
       "nombre": "Quencher 1200ml",
       "descripcion": "Vaso térmico Quencher de 1200ml con manija, tapa y bombilla. Mantiene tus bebidas a la temperatura ideal.",
@@ -58,7 +58,7 @@
       "imagenes": [
         "img/Vasos 1200 Estampado.jpeg"
       ],
-      "cantidad": 2,
+      "cantidad": 1,
       "precio": 13000,
       "destacado": false,
       "nombre": "Vasos 1200ml Estampados",
@@ -72,7 +72,7 @@
       "imagenes": [
         "img/Hoppies Deportivos.jpeg"
       ],
-      "cantidad": 1,
+      "cantidad": 0,
       "precio": 15000,
       "destacado": false,
       "nombre": "Hoppies Deportivos",
@@ -100,7 +100,7 @@
       "imagenes": [
         "img/productos/1000879468.jpg"
       ],
-      "cantidad": 1,
+      "cantidad": 3,
       "precio": 27000,
       "destacado": true,
       "nombre": "Jarras de Tereré 2L",
@@ -128,7 +128,7 @@
       "imagenes": [
         "img/Pava Electrica.jpeg"
       ],
-      "cantidad": 0,
+      "cantidad": 2,
       "precio": 13000,
       "destacado": true,
       "nombre": "Pava Eléctrica",
@@ -184,7 +184,7 @@
       "imagenes": [
         "img/Astronauta Parlante.jpeg"
       ],
-      "cantidad": 1,
+      "cantidad": 0,
       "precio": 24000,
       "destacado": true,
       "nombre": "Astronauta Parlante",
@@ -226,7 +226,7 @@
       "imagenes": [
         "img/Cargador de Auto 5 en 1.jpeg"
       ],
-      "cantidad": 1,
+      "cantidad": 0,
       "precio": 29000,
       "destacado": false,
       "nombre": "Cargador de Auto 5 en 1",
@@ -296,6 +296,7 @@
       "imagenes": [
         "img/Alajero Rosa Eterna.jpeg"
       ],
+      "cantidad": 7,
       "precio": 13500,
       "destacado": false,
       "nombre": "Alhajero Rosa Eterna",
@@ -309,6 +310,7 @@
       "imagenes": [
         "img/Alajeros.jpeg"
       ],
+      "cantidad": 1,
       "precio": 13500,
       "destacado": false,
       "nombre": "Alhajeros",
