@@ -4,6 +4,182 @@
       "destacado": false,
       "stock": true,
       "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.17.jpeg"
+      ],
+      "nombre": "Vaso Vidrio Terere",
+      "categoria": "Mate y Terere",
+      "precio": 9500,
+      "cantidad": 5
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.15-1-.jpeg"
+      ],
+      "nombre": "Hoppie 350ml",
+      "categoria": "Vasos y Hoppies",
+      "precio": 12000,
+      "cantidad": 2
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.15-3-.jpeg"
+      ],
+      "nombre": "Termo Pico System 1L",
+      "categoria": "Mate y Terere",
+      "precio": 20000,
+      "cantidad": 2
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.15-2-.jpeg"
+      ],
+      "nombre": "Hoppie Garrafita ",
+      "categoria": "Vasos y Hoppies",
+      "precio": 12000,
+      "cantidad": 4
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.14.jpeg"
+      ],
+      "nombre": "Cocodrilo Juguete",
+      "categoria": "Juguetes",
+      "precio": 12000,
+      "cantidad": 2
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.13-1-.jpeg"
+      ],
+      "nombre": "Capibara Dance",
+      "categoria": "Juguetes",
+      "precio": 10000,
+      "cantidad": 1
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.12.jpeg"
+      ],
+      "nombre": "Combo Mate Contigo",
+      "categoria": "Mate y Terere",
+      "precio": 25000,
+      "cantidad": 2
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.14-1-.jpeg"
+      ],
+      "nombre": "Bowl Ceramica",
+      "categoria": "Hogar y Cocina",
+      "precio": 4000,
+      "cantidad": 10
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.18.jpeg"
+      ],
+      "nombre": "Vaso Cafetero 750ml",
+      "categoria": "Vasos y Hoppies",
+      "precio": 14999,
+      "cantidad": 3
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.17-2-.jpeg"
+      ],
+      "nombre": "Oximetros",
+      "precio": 10000,
+      "cantidad": 2,
+      "categoria": "Salud"
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.16-1-.jpeg"
+      ],
+      "nombre": "Hoppie Deportivo 750ml",
+      "categoria": "Vasos y Hoppies",
+      "precio": 10999,
+      "cantidad": 5
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.17-1-.jpeg"
+      ],
+      "nombre": "Vaso Antivuelco",
+      "categoria": "Vasos y Hoppies",
+      "precio": 8000,
+      "cantidad": 3
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.15.jpeg"
+      ],
+      "nombre": "Combo Destapador",
+      "categoria": "regalos",
+      "precio": 12000,
+      "cantidad": 2
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.17-3-.jpeg"
+      ],
+      "nombre": "Nebulizador Portatil",
+      "precio": 12500,
+      "cantidad": 3,
+      "categoria": "Salud"
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.16.jpeg"
+      ],
+      "nombre": "Galon Estampado",
+      "categoria": "Mate y Terere",
+      "precio": 29000,
+      "cantidad": 1,
+      "descripcion": "Galon Estampado 2L con juego de Terere y bombilla"
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
+        "img/productos/whatsapp-image-2026-12-09-at-08.54.13.jpeg"
+      ],
+      "nombre": "Planchita Rizador",
+      "cantidad": 1,
+      "precio": 18000
+    },
+    {
+      "destacado": false,
+      "stock": true,
+      "imagenes": [
         "img/productos/whatsapp-image-2026-11-02-at-19.55.39.jpeg"
       ],
       "cantidad": 1,
